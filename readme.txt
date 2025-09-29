@@ -1,1 +1,2 @@
-asi va a funcionar el regristro de usuario 
+asi va a funcionar el regristro de usuario -revisado 
+
