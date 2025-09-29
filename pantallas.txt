@@ -1,2 +1,6 @@
 modifico este arcihvio para un  bien común
+<<<<<<< HEAD
 a -revisado
+=======
+a -revisado 
+>>>>>>> devFront
